@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Database / cache
+*.db
+*.sqlite
+*.sqlite3
+.cache/
+.qdrant/
+redis-data/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Large files / data
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.onnx
+models/
+checkpoints/
+data/
+datasets/
+outputs/
+runs/
+
+# Restore backups
+*.before_restore
+*.before_full_history_restore
+*.before_lostfound_restore
+*.before_backend_history_restore
