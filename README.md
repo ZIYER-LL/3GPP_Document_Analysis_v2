@@ -1,6 +1,6 @@
 ```mermaid
 graph LR
-    %% ==================== 工业级極简配色 ====================
+    %% ==================== 工业级极简配色 ====================
     classDef inputExit fill:#F5F5F5,stroke:#9E9E9E,stroke-width:2px,color:#333;
     classDef mainControl fill:#EFF6FF,stroke:#3B82F6,stroke-width:2px,color:#1E3A8A,font-weight:bold;
     classDef opNode fill:#FFFFFF,stroke:#10B981,stroke-width:1.5px,color:#065F46;
@@ -59,10 +59,10 @@ graph LR
         SD4[● final_report / citations / job_status]
     end
 
-    %% 用单一边界框代表全节点无状态、对上下文中枢的全面读写，彻底干掉交叉虚线
-    Pipeline_Stage <.-.->|全局状态读写| SS
-    Control_Stage -.->|初始化/解析| SS
-    Guard_Stage -.->|校验/更新| SS
+    %% ==================== 状态读写关系（标准节点连线，解决报错） ====================
+    TD -.->|1. 初始化状态| SS
+    Pipeline_Stage -.->|2. 读写上下文| SS
+    Guard_Stage -.->|3. 读取并校验| SS
 
     %% ==================== 样式注入 ====================
     class In,Out inputExit;
