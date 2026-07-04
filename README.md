@@ -1,3 +1,4 @@
+```mermaid
 graph LR
     %% ==================== 样式定义 ====================
     classDef inputExit fill:#E0E0E0,stroke:#9E9E9E,stroke-width:2px,color:#333;
@@ -71,3 +72,4 @@ graph LR
     class R1,R3,R4,DS2,MS2,MS3,MS4,GA3,GA4,AW1,RW2,RW3,RW4 operatorNode;
     class VG1,VG2,VG3,VG4,FB guardNode;
     class SS stateContainer;
+```
